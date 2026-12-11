@@ -54,7 +54,13 @@ Nguồn: `submission/slo.json` (`availability`, `window_days`). Ý nghĩa: Lưu 
 | starter (`results/before/chaos.json`) | _(điền)_ | _(điền)_ | _(điền)_ |
 | _(điền)_ | _(điền)_ | _(điền)_ | _(điền)_ |
 
-**B2.** Status được retry và lý do: _(điền)_
+**B2.** Status được retry và lý do:
+
+- 429: Không
+- 500 / 502 / 503 / 504: Có
+- Timeout / Connection error: Có
+- 400: Không
+- 401 / 403: Không
 
 **B3.** Đánh đổi `retry-after` với TTFT ở `ratelimit`: _(điền)_
 
